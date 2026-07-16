@@ -6,9 +6,9 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    // ==========================================================================
+   
     // 1. Cabecera Pegajosa (Sticky Header) & Enlaces Activos al hacer Scroll
-    // ==========================================================================
+   
     const header = document.getElementById('header');
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('section');
@@ -42,9 +42,9 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', handleScroll);
 
 
-    // ==========================================================================
+    
     // 2. Menú Hamburguesa para Dispositivos Móviles
-    // ==========================================================================
+    
     const menuToggle = document.getElementById('menuToggle');
     const navMenu = document.getElementById('navMenu');
 
@@ -64,9 +64,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 
-    // ==========================================================================
+   
     // 3. Filtrado de Tarjetas de Servicios
-    // ==========================================================================
+   
     const tabButtons = document.querySelectorAll('.tab-btn');
     const serviceCards = document.querySelectorAll('.service-card');
 
@@ -91,9 +91,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // ==========================================================================
+   
     // 4. Enlace Rápido de Reserva desde Servicios
-    // ==========================================================================
+   
     const bookButtons = document.querySelectorAll('.btn-book');
     const serviceSelect = document.getElementById('serviceSelect');
 
@@ -107,9 +107,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // ==========================================================================
+    
     // 5. Selección de Especialistas en Reserva
-    // ==========================================================================
+    
     const specialistItems = document.querySelectorAll('.specialist-item');
     const selectedSpecialistInput = document.getElementById('selectedSpecialist');
 
@@ -126,9 +126,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // ==========================================================================
+   
     // 6. Selector de Fecha y Bloques de Horarios Dinámicos
-    // ==========================================================================
+   
     const bookingDateInput = document.getElementById('bookingDate');
     const timeSlotsContainer = document.getElementById('timeSlots');
     let selectedTimeSlot = '';
@@ -186,9 +186,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 
-    // ==========================================================================
+  
     // 7. Gestión del Formulario de Reserva e Historial local
-    // ==========================================================================
+   
     const appointmentForm = document.getElementById('appointmentForm');
     const successModal = document.getElementById('successModal');
     const closeModalBtn = document.getElementById('closeModalBtn');
