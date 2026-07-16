@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Reserva tu cita en Aura Salon & Spa. Disfruta de nuestros servicios premium de cabello, uñas, maquillaje y tratamientos faciales en un ambiente exclusivo.">
+    <title>Salon beauty y Spa</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-header" id="header">
+        <div class="container navbar-container">
+            <a href="#" class="brand-logo">
+                <span class="logo-text">Salon</span>
+                <span class="logo-subtext">beauty y Spa</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#reservas" class="nav-link">Agendar Cita</a></li>
+                    <li><a href="#reseñas" class="nav-link">Reseñas</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#reservas" class="btn btn-primary btn-nav-cta">Reservar Ahora</a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Tu refugio de bienestar y estilo</span>
+                    <h1 class="hero-title">Despierta la mejor versión de ti</h1>
+                    <p class="hero-description">Experimenta el verdadero lujo y cuidado personal, Nos
+                        especializamos en realzar tu belleza natural con tratamientos exclusivos y un equipo de
+                        profesionales apasionados.</p>
+                    <div class="hero-buttons">
+                        <a href="#reservas" class="btn btn-primary btn-lg">Reservar una Cita</a>
+                        <a href="#servicios" class="btn btn-outline btn-lg">Explorar Servicios</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights / Características -->
+        <section class="features-section">
+            <div class="container features-container">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>Cuidado Natural Premium</h3>
+                    <p>Utilizamos productos orgánicos y libres de crueldad animal, seleccionados cuidadosamente para
+                        cuidar tu salud y la del planeta.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Especialistas Certificados</h3>
+                    <p>Nuestro equipo de estilistas y esteticistas cuenta con certificaciones internacionales y se
+                        capacita continuamente.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                            <line x1="9" y1="9" x2="9.01" y2="9" />
+                            <line x1="15" y1="9" x2="15.01" y2="9" />
+                        </svg>
+                    </div>
+                    <h3>Experiencia Relajante</h3>
+                    <p>Disfruta de aromaterapia personalizada, una copa de cortesía y la música ambiental perfecta para
+                        desconectarte del mundo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Nuestra Carta de Servicios</span>
+                    <h2 class="section-title">El Arte del Cuidado y Estilo</h2>
+                    <p class="section-description">Ofrecemos una amplia gama de tratamientos diseñados para revitalizar
+                        tu cuerpo, mente y espíritu.</p>
+                </div>
+
+                <!-- Tabs de Filtro -->
+                <div class="services-tabs">
+                    <button class="tab-btn active" data-category="todos">Todos</button>
+                    <button class="tab-btn" data-category="cabello">Cabello</button>
+                    <button class="tab-btn" data-category="unas">Uñas</button>
+                    <button class="tab-btn" data-category="maquillaje">Maquillaje</button>
+                    <button class="tab-btn" data-category="faciales">Tratamientos</button>
+                </div>
+
+                <!-- Grid de Servicios -->
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Cabello 1 -->
+                    <div class="service-card" data-category="cabello">
+                        <div class="service-img-placeholder hair-1">
+                            <span class="service-tag">Cabello</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Corte de Diseño & Styling</h3>
+                            <p class="service-text">Asesoría de imagen personalizada, lavado relajante con masaje
+                                capilar, corte y peinado profesional.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 50 min
+                                    </span>
+                                    <span class="service-price">$35.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Corte de Diseño & Styling">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cabello 2 -->
+                    <div class="service-card" data-category="cabello">
+                        <div class="service-img-placeholder hair-2">
+                            <span class="service-tag">Cabello</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Balayage & Coloración Premium</h3>
+                            <p class="service-text">Técnica de degradado suave y color personalizado usando tinturas
+                                orgánicas protectoras del cabello.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 180 min
+                                    </span>
+                                    <span class="service-price">$120.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Balayage & Coloración Premium">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cabello 3 -->
+                    <div class="service-card" data-category="cabello">
+                        <div class="service-img-placeholder hair-3">
+                            <span class="service-tag">Cabello</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Terapia de Hidratación Profunda</h3>
+                            <p class="service-text">Tratamiento intensivo a base de ácido hialurónico y aceites
+                                esenciales para recuperar el brillo y elasticidad.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 60 min
+                                    </span>
+                                    <span class="service-price">$45.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Terapia de Hidratación Profunda">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Uñas 1 -->
+                    <div class="service-card" data-category="unas">
+                        <div class="service-img-placeholder nail-1">
+                            <span class="service-tag">Uñas</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Manicura Rusa Combinada</h3>
+                            <p class="service-text">Limpieza profunda de cutículas con torno profesional, esmaltado
+                                semipermanente impecable y nivelación con base de gel.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 75 min
+                                    </span>
+                                    <span class="service-price">$28.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Manicura Rusa Combinada">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Uñas 2 -->
+                    <div class="service-card" data-category="unas">
+                        <div class="service-img-placeholder nail-2">
+                            <span class="service-tag">Uñas</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Extensiones de Gel Esculpidas</h3>
+                            <p class="service-text">Diseño de largo personalizado, modeladas con gel de alta gama y
+                                decoradas con arte de uñas moderno.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 120 min
+                                    </span>
+                                    <span class="service-price">$55.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Extensiones de Gel Esculpidas">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Uñas 3 -->
+                    <div class="service-card" data-category="unas">
+                        <div class="service-img-placeholder nail-3">
+                            <span class="service-tag">Uñas</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Pedicura Jelly Spa</h3>
+                            <p class="service-text">Experiencia sensorial de pedicura en gelatina relajante con sales de
+                                baño, exfoliación profunda y masaje hidratante.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 60 min
+                                    </span>
+                                    <span class="service-price">$38.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Pedicura Jelly Spa">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Maquillaje 1 -->
+                    <div class="service-card" data-category="maquillaje">
+                        <div class="service-img-placeholder makeup-1">
+                            <span class="service-tag">Maquillaje</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Maquillaje Social & Gala</h3>
+                            <p class="service-text">Ideal para eventos especiales. Aplicación de alta duración,
+                                contorneo profesional y pestañas postizas incluidas.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 90 min
+                                    </span>
+                                    <span class="service-price">$65.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Maquillaje Social & Gala">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Maquillaje 2 -->
+                    <div class="service-card" data-category="maquillaje">
+                        <div class="service-img-placeholder makeup-2">
+                            <span class="service-tag">Maquillaje</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Diseño & Laminado de Cejas</h3>
+                            <p class="service-text">Diseño de cejas según la estructura facial, laminado para lograr
+                                definición y nutrición con keratina.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 45 min
+                                    </span>
+                                    <span class="service-price">$25.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Diseño & Laminado de Cejas">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Faciales 1 -->
+                    <div class="service-card" data-category="faciales">
+                        <div class="service-img-placeholder facial-1">
+                            <span class="service-tag">Tratamientos</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Limpieza Facial Oxigenante</h3>
+                            <p class="service-text">Eliminación de impurezas profunda con exfoliación ultrasónica,
+                                terapia de oxígeno y mascarilla regeneradora.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 60 min
+                                    </span>
+                                    <span class="service-price">$48.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Limpieza Facial Oxigenante">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Faciales 2 -->
+                    <div class="service-card" data-category="faciales">
+                        <div class="service-img-placeholder facial-2">
+                            <span class="service-tag">Tratamientos</span>
+                        </div>
+                        <div class="service-body">
+                            <h3 class="service-name">Facial de Oro & Ácido Hialurónico</h3>
+                            <p class="service-text">Tratamiento rejuvenecedor de lujo con micropartículas de oro y
+                                ampollas de hidratación para un brillo inmediato.</p>
+                            <div class="service-footer">
+                                <div class="service-meta">
+                                    <span class="service-duration">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polyline points="12 6 12 12 16 14" />
+                                        </svg> 75 min
+                                    </span>
+                                    <span class="service-price">$70.00</span>
+                                </div>
+                                <a href="#reservas" class="btn btn-outline btn-sm btn-book"
+                                    data-service="Facial de Oro & Ácido Hialurónico">Reservar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="reservas" class="booking-section">
+            <div class="booking-background-decor"></div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Planifica tu Visita</span>
+                    <h2 class="section-title">Reserva tu Experiencia</h2>
+                    <p class="section-description">Agenda en pocos pasos tu tratamiento ideal con nuestras especialistas
+                        en un horario que te convenga.</p>
+                </div>
+
+                <div class="booking-grid">
+                    <!-- Left: Specialists / Info -->
+                    <div class="booking-info">
+                        <h3>Nuestras Especialistas</h3>
+                        <p class="booking-info-text">Elige a la profesional que te guiará en tu sesión de belleza:</p>
+
+                        <div class="specialists-list">
+                            <!-- Especialista 1-->
+                            <div class="specialist-item selected" data-specialist="Elena Fuentes">
+                                <div class="specialist-avatar elena"></div>
+                                <div class="specialist-details">
+                                    <h4>Elena Fuentes</h4>
+                                    <p>Máster en Coloración & Styling</p>
+                                </div>
+                                <div class="select-badge"></div>
+                            </div>
+
+                            <!-- Especialiista 2 -->
+                            <div class="specialist-item" data-specialist="Sofía Valenzuela">
+                                <div class="specialist-avatar sofia"></div>
+                                <div class="specialist-details">
+                                    <h4>Sofía Valenzuela</h4>
+                                    <p>Artista del Arte de Uñas & Estructuras</p>
+                                </div>
+                                <div class="select-badge"></div>
+                            </div>
+
+                            <!-- Especialista 3-->
+                            <div class="specialist-item" data-specialist="Valentina Silva">
+                                <div class="specialist-avatar valentina"></div>
+                                <div class="specialist-details">
+                                    <h4>Valentina Silva</h4>
+                                    <p>Cosmiatra & Especialista en Tratamientos</p>
+                                </div>
+                                <div class="select-badge"></div>
+                            </div>
+                        </div>
+
+                        <div class="booking-perks">
+                            <div class="perk-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg>
+                                <span>Recordatorios SMS & Email</span>
+                            </div>
+                            <div class="perk-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg>
+                                <span>Cancelación gratuita (hasta 24h antes)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form -->
+                    <div class="booking-form-container">
+                        <form id="appointmentForm" class="booking-form">
+                            <!-- Selected Specialist (Hidden Input managed by JS) -->
+                            <input type="hidden" name="specialist" id="selectedSpecialist" value="Elena Fuentes">
+
+                            <div class="form-group">
+                                <label for="serviceSelect">Selecciona el Servicio *</label>
+                                <select id="serviceSelect" name="service" required>
+                                    <option value="" disabled selected>Selecciona una opción...</option>
+                                    <optgroup label="Cabello">
+                                        <option value="Corte de Diseño & Styling">Corte de Diseño & Styling ($35.00)
+                                        </option>
+                                        <option value="Balayage & Coloración Premium">Balayage & Coloración Premium
+                                            ($120.00)</option>
+                                        <option value="Terapia de Hidratación Profunda">Terapia de Hidratación Profunda
+                                            ($45.00)</option>
+                                    </optgroup>
+                                    <optgroup label="Uñas">
+                                        <option value="Manicura Rusa Combinada">Manicura Rusa Combinada ($28.00)
+                                        </option>
+                                        <option value="Extensiones de Gel Esculpidas">Extensiones de Gel Esculpidas
+                                            ($55.00)</option>
+                                        <option value="Pedicura Jelly Spa">Pedicura Jelly Spa ($38.00)</option>
+                                    </optgroup>
+                                    <optgroup label="Maquillaje">
+                                        <option value="Maquillaje Social & Gala">Maquillaje Social & Gala ($65.00)
+                                        </option>
+                                        <option value="Diseño & Laminado de Cejas">Diseño & Laminado de Cejas ($25.00)
+                                        </option>
+                                    </optgroup>
+                                    <optgroup label="Tratamientos Faciales">
+                                        <option value="Limpieza Facial Oxigenante">Limpieza Facial Oxigenante ($48.00)
+                                        </option>
+                                        <option value="Facial de Oro & Ácido Hialurónico">Facial de Oro & Ácido
+                                            Hialurónico ($70.00)</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookingDate">Fecha *</label>
+                                    <input type="date" id="bookingDate" name="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Hora disponible *</label>
+                                    <div class="time-slots-container" id="timeSlots">
+                                        <!-- Generado dinámicamente por JS al seleccionar fecha -->
+                                        <span class="placeholder-text">Selecciona una fecha primero</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="clientName">Nombre Completo *</label>
+                                <input type="text" id="clientName" name="name" placeholder="Ej. Ana García" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="clientPhone">Teléfono *</label>
+                                    <input type="tel" id="clientPhone" name="phone" placeholder="Ej. +56 9 1234 5678"
+                                        required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="clientEmail">Correo Electrónico *</label>
+                                    <input type="email" id="clientEmail" name="email" placeholder="Ej. ana@correo.com"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="clientNotes">Notas Adicionales (Opcional)</label>
+                                <textarea id="clientNotes" name="notes"
+                                    placeholder="Cuéntanos si tienes alguna preferencia o necesidad especial..."
+                                    rows="2"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBooking">Confirmar
+                                Reserva</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal de Éxito de Cita -->
+        <div class="modal-overlay" id="successModal">
+            <div class="success-modal">
+                <div class="success-icon-wrapper">
+                    <svg class="checkmark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                        <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none" />
+                        <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+                    </svg>
+                </div>
+                <h2>¡Cita Solicitada con Éxito!</h2>
+                <p>Te hemos enviado una confirmación y los detalles de tu cita a tu correo electrónico.</p>
+
+                <div class="appointment-summary">
+                    <div class="summary-item">
+                        <span class="label">Servicio:</span>
+                        <span class="value" id="summaryService">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Especialista:</span>
+                        <span class="value" id="summarySpecialist">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Fecha y Hora:</span>
+                        <span class="value" id="summaryDateTime">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Cliente:</span>
+                        <span class="value" id="summaryClient">-</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="closeModalBtn">Cerrar</button>
+            </div>
+        </div>
+
+        <!-- Reviews Section -->
+        <section id="reseñas" class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Nuestras Clientas Opinan</span>
+                    <h2 class="section-title">Experiencias </h2>
+                    <p class="section-description">Nos esforzamos por ofrecer un servicio inigualable. Aquí compartimos
+                        los testimonios reales de nuestra comunidad.</p>
+                </div>
+
+                <div class="reviews-container">
+                    <!-- Left Column: Score Stats -->
+                    <div class="reviews-stats-card">
+                        <div class="rating-overall">
+                            <span class="rating-big">4.9</span>
+                            <div class="stars-display large-stars">
+                                <span class="star-fill">★</span>
+                                <span class="star-fill">★</span>
+                                <span class="star-fill">★</span>
+                                <span class="star-fill">★</span>
+                                <span class="star-fill">★</span>
+                            </div>
+                            <span class="rating-count">Basado en 148 reseñas</span>
+                        </div>
+
+                        <div class="rating-bars">
+                            <div class="bar-item">
+                                <span class="bar-label">5 estrellas</span>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="width: 92%;"></div>
+                                </div>
+                                <span class="bar-pct">92%</span>
+                            </div>
+                            <div class="bar-item">
+                                <span class="bar-label">4 estrellas</span>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="width: 6%;"></div>
+                                </div>
+                                <span class="bar-pct">6%</span>
+                            </div>
+                            <div class="bar-item">
+                                <span class="bar-label">3 estrellas</span>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="width: 2%;"></div>
+                                </div>
+                                <span class="bar-pct">2%</span>
+                            </div>
+                            <div class="bar-item">
+                                <span class="bar-label">2 estrellas</span>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="bar-pct">0%</span>
+                            </div>
+                            <div class="bar-item">
+                                <span class="bar-label">1 estrella</span>
+                                <div class="bar-track">
+                                    <div class="bar-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="bar-pct">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Feed and Add Review -->
+                    <div class="reviews-feed-wrapper">
+                        <!-- Feed -->
+                        <div class="reviews-feed" id="reviewsFeed">
+                            <!-- Reviews will load here dynamically via JS -->
+                        </div>
+
+                        <!-- Add Review Form -->
+                        <div class="add-review-card">
+                            <h3>Comparte tu Experiencia</h3>
+                            <p>Tu opinión nos ayuda a mantener nuestra calidad.</p>
+
+                            <form id="reviewForm" class="review-form">
+                                <div class="form-group">
+                                    <label>Tu Calificación *</label>
+                                    <div class="interactive-stars" id="starRatingSelector">
+                                        <button type="button" class="star-selector-btn" data-rating="1">★</button>
+                                        <button type="button" class="star-selector-btn" data-rating="2">★</button>
+                                        <button type="button" class="star-selector-btn" data-rating="3">★</button>
+                                        <button type="button" class="star-selector-btn" data-rating="4">★</button>
+                                        <button type="button" class="star-selector-btn" data-rating="5">★</button>
+                                    </div>
+                                    <input type="hidden" name="rating" id="selectedRating" value="" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="reviewerName">Nombre Completo *</label>
+                                    <input type="text" id="reviewerName" name="name" placeholder="Ej. Camila Silva"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="reviewComment">Comentario *</label>
+                                    <textarea id="reviewComment" name="comment"
+                                        placeholder="Cuéntanos qué te pareció el servicio, tu especialista y las instalaciones..."
+                                        rows="3" required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-secondary">Enviar Reseña</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">¿Dónde encontrarnos?</span>
+                    <h2 class="section-title">Contacto & Ubicación</h2>
+                    <p class="section-description">Resuelve tus dudas directamente o visítanos en nuestro salón de
+                        belleza.</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <!-- Contact Cards -->
+                    <div class="contact-cards-container">
+
+                        <!-- Card 1: Horarios -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                            </div>
+                            <div class="contact-card-details">
+                                <h3>Horarios de Atención</h3>
+                                <ul class="hours-list">
+                                    <li><span>Lunes a Viernes:</span> <span>09:00 - 20:00</span></li>
+                                    <li><span>Sábado:</span> <span>09:00 - 18:00</span></li>
+                                    <li><span>Domingo:</span> <span>Cerrado</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Contact Details -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div class="contact-card-details">
+                                <h3>Canales Directos</h3>
+                                <p class="contact-item"><strong>Teléfono / WhatsApp:</strong> <a href="tel:+56912345678"
+                                        class="contact-link">+1 809-555-2222</a></p>
+                                <p class="contact-item"><strong>Email:</strong> <a href="mailto:hola@aurasalon.com"
+                                        class="contact-link">hola@salonbeautyspa.com</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Dirección -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div class="contact-card-details">
+                                <h3>Nuestra Ubicación</h3>
+                                <p>Santiago de los caballeros.</p>
+                                <a href="https://maps.app.goo.gl/fQcHhkdyzRkk99MY9" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline btn-sm btn-map-link">Ver en Google
+                                    Maps</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Styled Simulated Map Map -->
+                    <div class="map-container-wrapper">
+                        <div class="simulated-map">
+                            <div class="map-card-glow"></div>
+                            <div class="map-overlay">
+                                <div class="map-marker">
+                                    <div class="pulse"></div>
+                                    <div class="pin"></div>
+                                </div>
+                                <div class="map-bubble">
+                                    <h4>Salon beauty y Spa</h4>
+                                    <p>Santiago de los caballeros</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo footer-logo">
+                    <span class="logo-text">Salon</span>
+                    <span class="logo-subtext">beauty y Spa</span>
+                </a>
+                <p class="footer-desc">Espacio de bienestar dedicado a realzar tu belleza y brindarte momentos de
+                    relajación absoluta con tratamientos excepcionales.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram" class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest" class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8 22a9 9 0 0 1-5.36-1.63 9 9 0 1 1 14.54-6.37C17.18 20 12 22 8 22z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#reservas">Agendar Cita</a></li>
+                    <li><a href="#reseñas">Reseñas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-group">
+                <h3>Servicios Destacados</h3>
+                <ul>
+                    <li><a href="#servicios">Balayage & Coloración</a></li>
+                    <li><a href="#servicios">Corte & Peinado</a></li>
+                    <li><a href="#servicios">Manicura Rusa</a></li>
+                    <li><a href="#servicios">Limpieza Facial Oxigenante</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Salon beauty & Spa. Todos los derechos reservados. Diseñado para realzar tu belleza.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lógica JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
